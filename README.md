@@ -28,13 +28,13 @@ Como alternativa, sem Docker: `python3 -m http.server 8000` na pasta do projeto,
 
 Com Node.js instalado, execute `npm test`. Os testes verificam a classe, as médias, a aprovação, a ordenação, as contagens e a lista vazia. O app não precisa de pacotes npm para rodar.
 
-## Versionar e compartilhar no GitHub
+## Código no GitHub
 
-O arquivo ZIP entregue já inclui o histórico Git com o projeto versionado. Depois de extrair o ZIP e criar um repositório vazio no GitHub (sem README gerado pelo site), execute na pasta do projeto:
+Este projeto já está publicado em <https://github.com/higoria/devtech-alunos>. Para entregar a atividade, compartilhe esse link. Para obter a versão atual e continuar o desenvolvimento:
 
 ```bash
-git remote add origin https://github.com/SEU-USUARIO/devtech-alunos.git
-git push -u origin main
+git clone https://github.com/higoria/devtech-alunos.git
+cd devtech-alunos
 ```
 
-Troque `SEU-USUARIO` pelo seu usuário. Se o aplicativo usado para extrair o ZIP não preservar a pasta oculta `.git`, inicialize novamente com `git init -b main`, `git add .` e `git commit -m "Implementa gerenciamento de alunos e relatorios"` antes de adicionar o remote.
+O ZIP entregue anteriormente é uma cópia offline com histórico Git independente. Para fazer novas alterações no repositório publicado, comece pelo `git clone` acima.
